@@ -19,3 +19,11 @@ Review [requirments.txt](requirments.txt) and the local `config.yaml` lookups be
 [app.py](app.py) defines `POST /chatbot` with a query parameter `q` and a JSON object body. The intended response has a `response` field. The imported `main.py` starts an interactive input loop at module level, which can block API startup. Move that loop behind a Python main guard before serving the API.
 
 To test retrieval separately, choose a sentence from an extracted document and check the returned passage IDs against the original text.
+
+## Evaluate the retrieval path
+
+Use one short passage and ask the same question in two languages. Save the translated question, the retrieved passage ID and the proposed reply separately. This makes a translation mistake distinguishable from a retrieval error when the full pipeline is enabled.
+
+---
+
+**Topics** · [python](https://github.com/topics/python) · [fastapi](https://github.com/topics/fastapi) · [nlp](https://github.com/topics/nlp) · [darija](https://github.com/topics/darija) · [pinecone](https://github.com/topics/pinecone) · [pdf](https://github.com/topics/pdf)
